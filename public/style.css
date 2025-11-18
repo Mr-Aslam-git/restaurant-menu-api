@@ -1,0 +1,49 @@
+/* Basic presentable styling */
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: #f9f6f2;
+color: #222;
+margin: 0;
+padding: 20px;
+}
+.container {
+max-width: 900px;
+margin: 0 auto;
+background: #fff;
+padding: 24px;
+border-radius: 10px;
+box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+}
+header h1 { margin: 0; font-size: 28px; }
+.welcome { color: #555; }
+.controls { margin: 16px 0; }
+.controls button {
+margin-right: 10px;
+padding: 10px 14px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+background: #0b6efd;
+color: white;
+}
+.output { margin-top: 16px; }
+.menu-item {
+border: 1px solid #eee;
+padding: 12px;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+.menu-item h3 { margin: 0 0 6px 0; }
+.badge {
+display: inline-block;
+padding: 4px 8px;
+border-radius: 12px;
+font-size: 12px;
+margin-left: 8px;
+background: #d1ffd6;
+color: #166f2b;
+}
+.price { font-weight: bold; }
+.category { font-style: italic; color: #666; }
+.category-count { padding: 10px 12px; border-radius: 8px; background:#f1f5ff; margin-bottom: 8px; }
+.hint { color: #777; }
